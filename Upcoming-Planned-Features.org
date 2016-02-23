@@ -1,0 +1,8 @@
+* Planned Features
+
+The following are planned or upcoming features for Cobalt
+
+| *Feature Name* | *Status* |
+| Priority/Weight on Chores/Assignments |Planned|
+|Push Notifications on mobile|Planned|
+|Add user preferences for preferred chores|Planned|
